@@ -1,0 +1,74 @@
+{%- comment -%}
+Article comments, stored in GitHub Discussions and shown by giscus
+(https://giscus.app). Nothing is requested from giscus.app or GitHub until the
+reader clicks "Load comments"; that choice is remembered on this browser so
+later articles load their comments as they scroll into view. Settings live
+under `comments.giscus` in _config.yml; `comments: false` in a post's front
+matter turns them off for that post.
+{%- endcomment -%}
+{%- assign giscus = site.comments.giscus -%}
+<h2 id="comments" class="unnumbered">Comments</h2>
+<div class="article-comments">
+    <div class="comments-consent">
+        <p>Comments are hosted on GitHub Discussions through <a href="https://giscus.app">giscus</a>.
+        Loading them connects to giscus.app and GitHub; posting needs a GitHub account.</p>
+        <button type="button" class="load-comments">Load comments</button>
+    </div>
+    <div class="giscus"></div>
+</div>
+<script>
+    (function () {
+        var root = document.documentElement;
+        var box = document.querySelector('.article-comments');
+        var consent = box.querySelector('.comments-consent');
+        var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+        var KEY = 'comments-optin';
+
+        function theme() {
+            var t = root.getAttribute('data-theme') || (media && media.matches ? 'dark' : 'light');
+            return t === 'dark' ? 'dark' : 'light';
+        }
+
+        function load(lazy) {
+            consent.hidden = true;
+            var s = document.createElement('script');
+            s.src = 'https://giscus.app/client.js';
+            s.async = true;
+            s.crossOrigin = 'anonymous';
+            var attrs = {
+                'repo': {{ giscus.repo | jsonify }},
+                'repo-id': {{ giscus.repo_id | jsonify }},
+                'category': {{ giscus.category | jsonify }},
+                'category-id': {{ giscus.category_id | jsonify }},
+                'mapping': 'pathname',
+                'strict': '1',
+                'reactions-enabled': '1',
+                'emit-metadata': '0',
+                'input-position': 'bottom',
+                'theme': theme(),
+                'lang': 'en',
+                'loading': lazy ? 'lazy' : 'eager'
+            };
+            Object.keys(attrs).forEach(function (k) { s.setAttribute('data-' + k, attrs[k]); });
+            box.appendChild(s);
+        }
+
+        // Keep the comments in step with the site's light/dark theme
+        function syncTheme() {
+            var frame = box.querySelector('iframe.giscus-frame');
+            if (!frame) return;
+            frame.contentWindow.postMessage({ giscus: { setConfig: { theme: theme() } } }, 'https://giscus.app');
+        }
+        new MutationObserver(syncTheme).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+        if (media && media.addEventListener) media.addEventListener('change', syncTheme);
+
+        box.querySelector('.load-comments').addEventListener('click', function () {
+            try { localStorage.setItem(KEY, '1'); } catch (e) {}
+            load(false);
+        });
+
+        var optedIn = false;
+        try { optedIn = localStorage.getItem(KEY) === '1'; } catch (e) {}
+        if (optedIn) load(true);
+    })();
+</script>

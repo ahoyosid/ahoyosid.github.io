@@ -26,6 +26,17 @@ plugins:
 # https://ahoyosid.goatcounter.com) to turn them on; empty = off.
 goatcounter: "ahoyosid"
 
+# Article comments via giscus (GitHub Discussions). Comments stay off until
+# category_id is set; copy the IDs from https://giscus.app after enabling
+# Discussions and installing the giscus app on this repository only.
+# A post can opt out with `comments: false` in its front matter.
+comments:
+    giscus:
+        repo: ahoyosid/ahoyosid.github.io
+        repo_id: "MDEwOlJlcG9zaXRvcnk2NjQ1Njc4Mg=="
+        category: Comments
+        category_id: "DIC_kwDOA_YMzs4DIiKa"
+
 # Used by jekyll-seo-tag for link previews and structured data
 lang: en
 author: Andrés Hoyos-Idrobo
