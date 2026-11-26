@@ -3,6 +3,17 @@
 # Fields: title, authors, venue, year, url (main link), arxiv, hal, code, nilearn,
 # figure + figure_alt (optional; schematic in img/papers/), summary, keywords.
 
+- title: "Probing the geometry of color representations in multilingual language models"
+  authors: "P. Loyola, E. Marrese-Taylor, A. Hoyos-Idrobo"
+  venue: "arXiv preprint arXiv:2610.18331"
+  year: 2026
+  bibkey: loyola2026probing
+  summary: "Color representations in multilingual language models align only weakly with perceptual color space: alignment peaks in intermediate layers, where color classification is most accurate, then fades toward the output, as does cross-lingual symmetry. The models share a color-language geometry across languages, not a color-perception one."
+  keywords: ["large language models", "multilingual", "color perception", "representation geometry"]
+  url: "https://arxiv.org/abs/2610.18331"
+  figure: "/img/papers/color-geometry-multilingual.svg"
+  figure_alt: "Across layers of a multilingual language model, alignment with perceptual color space peaks in the middle layers while cross-lingual symmetry weakens with depth"
+
 - title: "Annealing machine-assisted learning of graph neural network for combinatorial optimization"
   authors: "P. Loyola, K. Hasegawa, A. Hoyos-Idrobo, K. Ono, T. Suzumura, Y. Hirate, M. Yamaoka"
   venue: "NeurIPS 2024 Workshop on Machine Learning with New Compute Paradigms"

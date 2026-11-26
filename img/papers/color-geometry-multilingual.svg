@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="sans-serif">
+<title>Across the layers of a multilingual language model, alignment of color representations with perceptual color space peaks in the middle and declines, while cross-lingual symmetry weakens with depth</title>
+<rect width="400" height="300" fill="#ffffff"/>
+<text x="200" y="30" font-size="15" text-anchor="middle" fill="#333333" font-weight="bold">Color geometry across layers</text>
+<line x1="60" y1="235" x2="370" y2="235" stroke="#999999" stroke-width="1.2"/>
+<line x1="60" y1="235" x2="60" y2="60" stroke="#999999" stroke-width="1.2"/>
+<line x1="199.5" y1="235" x2="199.5" y2="103.0" stroke="#999999" stroke-width="1.2" stroke-dasharray="4,3"/>
+<path d="M60.0,89.8 L65.2,90.3 L70.3,91.0 L75.5,91.9 L80.7,92.8 L85.8,93.8 L91.0,94.9 L96.2,96.1 L101.3,97.3 L106.5,98.5 L111.7,99.8 L116.8,101.1 L122.0,102.4 L127.2,103.8 L132.3,105.2 L137.5,106.7 L142.7,108.1 L147.8,109.7 L153.0,111.2 L158.2,112.7 L163.3,114.3 L168.5,115.9 L173.7,117.6 L178.8,119.2 L184.0,120.9 L189.2,122.6 L194.3,124.3 L199.5,126.0 L204.7,127.8 L209.8,129.6 L215.0,131.3 L220.2,133.2 L225.3,135.0 L230.5,136.8 L235.7,138.7 L240.8,140.6 L246.0,142.5 L251.2,144.4 L256.3,146.3 L261.5,148.2 L266.7,150.2 L271.8,152.2 L277.0,154.1 L282.2,156.1 L287.3,158.2 L292.5,160.2 L297.7,162.2 L302.8,164.3 L308.0,166.3 L313.2,168.4 L318.3,170.5 L323.5,172.6 L328.7,174.7 L333.8,176.9 L339.0,179.0 L344.2,181.2 L349.3,183.3 L354.5,185.5 L359.7,187.7 L364.8,189.9 L370.0,192.1" fill="none" stroke="#d68c41" stroke-width="3" stroke-linecap="round"/>
+<path d="M60.0,203.7 L65.2,203.2 L70.3,202.5 L75.5,201.5 L80.7,200.4 L85.8,198.9 L91.0,197.2 L96.2,195.0 L101.3,192.4 L106.5,189.4 L111.7,185.8 L116.8,181.8 L122.0,177.2 L127.2,172.1 L132.3,166.5 L137.5,160.5 L142.7,154.2 L147.8,147.7 L153.0,141.0 L158.2,134.4 L163.3,128.1 L168.5,122.1 L173.7,116.7 L178.8,112.0 L184.0,108.1 L189.2,105.3 L194.3,103.6 L199.5,103.0 L204.7,103.6 L209.8,105.3 L215.0,108.1 L220.2,112.0 L225.3,116.7 L230.5,122.1 L235.7,128.1 L240.8,134.4 L246.0,141.0 L251.2,147.7 L256.3,154.2 L261.5,160.5 L266.7,166.5 L271.8,172.1 L277.0,177.2 L282.2,181.8 L287.3,185.8 L292.5,189.4 L297.7,192.4 L302.8,195.0 L308.0,197.2 L313.2,198.9 L318.3,200.4 L323.5,201.5 L328.7,202.5 L333.8,203.2 L339.0,203.7 L344.2,204.2 L349.3,204.5 L354.5,204.7 L359.7,204.9 L364.8,205.0 L370.0,205.1" fill="none" stroke="#337ab7" stroke-width="3" stroke-linecap="round"/>
+<circle cx="199.5" cy="103.0" r="5" fill="#337ab7" stroke="#ffffff" stroke-width="1.5"/>
+<text x="209.5" y="95.0" font-size="12" text-anchor="start" fill="#337ab7">peak: best color accuracy</text>
+<text x="370" y="222" font-size="12" text-anchor="end" fill="#337ab7">perceptual alignment</text>
+<text x="72.4" y="79.8" font-size="12" text-anchor="start" fill="#b06a24">cross-lingual symmetry</text>
+<text x="60" y="255" font-size="13" text-anchor="start" fill="#767676">input</text>
+<text x="370" y="255" font-size="13" text-anchor="end" fill="#767676">output</text>
+<text x="215.0" y="255" font-size="13" text-anchor="middle" fill="#767676">layer</text>
+<text x="200" y="285" font-size="13" text-anchor="middle" fill="#337ab7" font-style="italic">“rouge” · “rojo” · “赤” → same geometry?</text>
+</svg>

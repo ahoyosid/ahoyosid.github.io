@@ -173,6 +173,16 @@ loyola2024annealing: |
     primaryClass  = {cs.AI}
   }
 
+loyola2026probing: |
+  @misc{loyola2026probing,
+    author        = {Loyola, Pablo and Marrese-Taylor, Edison and Hoyos-Idrobo, Andrés},
+    title         = {Probing the Geometry of Color Representations in Multilingual Language Models},
+    year          = {2026},
+    eprint        = {2610.18331},
+    archivePrefix = {arXiv},
+    primaryClass  = {cs.CL}
+  }
+
 thirion2015fast: |
   @inproceedings{thirion2015fast,
     author        = {Thirion, Bertrand and Hoyos-Idrobo, Andrés and Kahn, Jonas and Varoquaux, Gael},
