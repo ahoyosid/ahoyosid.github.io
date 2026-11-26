@@ -173,6 +173,16 @@ loyola2024annealing: |
     primaryClass  = {cs.AI}
   }
 
+loyola2026colorref: |
+  @misc{loyola2026colorref,
+    author        = {Loyola, Pablo and Hoyos-Idrobo, Andrés and Marrese-Taylor, Edison and Rowat, Colin and Solano, Alfredo},
+    title         = {{ColorRef}: Calibrating Verbal Feedback for Color Revision},
+    year          = {2026},
+    eprint        = {2611.25653},
+    archivePrefix = {arXiv},
+    primaryClass  = {cs.CL}
+  }
+
 loyola2026probing: |
   @misc{loyola2026probing,
     author        = {Loyola, Pablo and Marrese-Taylor, Edison and Hoyos-Idrobo, Andrés},

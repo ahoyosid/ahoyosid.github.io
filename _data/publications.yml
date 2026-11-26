@@ -3,6 +3,17 @@
 # Fields: title, authors, venue, year, url (main link), arxiv, hal, code, nilearn,
 # figure + figure_alt (optional; schematic in img/papers/), summary, keywords.
 
+- title: "ColorRef: calibrating verbal feedback for color revision"
+  authors: "P. Loyola, A. Hoyos-Idrobo, E. Marrese-Taylor, C. Rowat, A. Solano"
+  venue: "arXiv preprint arXiv:2611.25653"
+  year: 2026
+  bibkey: loyola2026colorref
+  summary: "In a color reference game, language models follow the direction of a teacher's verbal corrections but not their size: strong modifiers make them overshoot. Choosing words such as \"a little\" or \"much\" to match each model's measured step sizes roughly halves one-step error compared with a fixed wording rule."
+  keywords: ["large language models", "verbal feedback", "calibration", "color language"]
+  url: "https://arxiv.org/abs/2611.25653"
+  figure: "/img/papers/colorref.svg"
+  figure_alt: "Revising a color from verbal feedback: a fixed rule such as \"much bluer\" overshoots the target, while wording calibrated to the model's step sizes, such as \"somewhat bluer\", lands near it"
+
 - title: "Probing the geometry of color representations in multilingual language models"
   authors: "P. Loyola, E. Marrese-Taylor, A. Hoyos-Idrobo"
   venue: "arXiv preprint arXiv:2610.18331"
