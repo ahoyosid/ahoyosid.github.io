@@ -8,3 +8,6 @@
 ^https://(www\.)?linkedin\.com/
 ^https://(twitter|x)\.com/
 ^https://scholar\.google\.com/
+# This site's own repo: github.com often answers CI runners with 503, and the
+# files it links to (e.g. LICENSE) live in this repo anyway.
+^https://github\.com/ahoyosid/ahoyosid\.github\.io/
