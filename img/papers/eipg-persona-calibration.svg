@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="sans-serif">
+<title>Economic-informed persona generation: a persona generator feeds an LLM simulator under interventions such as price, quality and sustainability; the gap between simulated and observed choices updates the generator, because persona text is not behavior</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#999999"/></marker>
+<marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d68c41"/></marker>
+</defs>
+<rect width="400" height="300" fill="#ffffff"/>
+<text x="200" y="28" font-size="15" text-anchor="middle" fill="#333333" font-weight="bold">Calibrating personas from behavior</text>
+<!-- persona generator -->
+<rect x="20" y="50" width="110" height="90" rx="6" fill="none" stroke="#337ab7" stroke-width="1.5"/>
+<text x="75" y="67" font-size="12" text-anchor="middle" fill="#337ab7">persona generator</text>
+<rect x="31" y="78" width="40" height="50" rx="3" fill="#f5f5f5" stroke="#999999"/>
+<circle cx="51" cy="91" r="6" fill="#337ab7"/>
+<line x1="38" y1="106" x2="64" y2="106" stroke="#999999" stroke-width="2"/>
+<line x1="38" y1="114" x2="60" y2="114" stroke="#999999" stroke-width="2"/>
+<line x1="38" y1="121" x2="56" y2="121" stroke="#999999" stroke-width="2"/>
+<rect x="79" y="78" width="40" height="50" rx="3" fill="#f5f5f5" stroke="#999999"/>
+<circle cx="99" cy="91" r="6" fill="#d68c41"/>
+<line x1="86" y1="106" x2="112" y2="106" stroke="#999999" stroke-width="2"/>
+<line x1="86" y1="114" x2="108" y2="114" stroke="#999999" stroke-width="2"/>
+<line x1="86" y1="121" x2="104" y2="121" stroke="#999999" stroke-width="2"/>
+<line x1="132" y1="95" x2="160" y2="95" stroke="#999999" stroke-width="2" marker-end="url(#arr)"/>
+<!-- LLM simulator -->
+<rect x="165" y="62" width="90" height="66" rx="6" fill="#cfe0f1" stroke="#337ab7" stroke-width="1.5"/>
+<text x="210" y="92" font-size="16" text-anchor="middle" fill="#337ab7" font-weight="bold">LLM</text>
+<text x="210" y="110" font-size="12" text-anchor="middle" fill="#337ab7">simulator</text>
+<line x1="210" y1="166" x2="210" y2="134" stroke="#999999" stroke-width="2" marker-end="url(#arr)"/>
+<text x="210" y="180" font-size="12" text-anchor="middle" fill="#333333">interventions</text>
+<text x="210" y="195" font-size="11" text-anchor="middle" fill="#767676">price · quality · sustainability</text>
+<line x1="257" y1="95" x2="276" y2="95" stroke="#999999" stroke-width="2" marker-end="url(#arr)"/>
+<!-- choices: simulated vs observed -->
+<text x="333" y="62" font-size="12" text-anchor="middle" fill="#333333">choices</text>
+<rect x="289" y="90" width="12" height="45" fill="#337ab7"/>
+<rect x="303" y="105" width="12" height="30" fill="#d68c41"/>
+<rect x="321" y="110" width="12" height="25" fill="#337ab7"/>
+<rect x="335" y="100" width="12" height="35" fill="#d68c41"/>
+<rect x="353" y="120" width="12" height="15" fill="#337ab7"/>
+<rect x="367" y="115" width="12" height="20" fill="#d68c41"/>
+<line x1="284" y1="135" x2="384" y2="135" stroke="#999999" stroke-width="1.2"/>
+<rect x="290" y="148" width="10" height="10" fill="#337ab7"/>
+<text x="305" y="157" font-size="11" fill="#333333">simulated</text>
+<rect x="290" y="164" width="10" height="10" fill="#d68c41"/>
+<text x="305" y="173" font-size="11" fill="#333333">observed</text>
+<!-- feedback loop -->
+<path d="M335,182 C335,255 75,255 75,146" fill="none" stroke="#d68c41" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arr-orange)"/>
+<text x="205" y="257" font-size="12" text-anchor="middle" fill="#b06a24">behavioral gap → update generator</text>
+<text x="200" y="287" font-size="13" text-anchor="middle" fill="#337ab7" font-style="italic">persona text ≠ behavior</text>
+</svg>

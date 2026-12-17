@@ -387,6 +387,38 @@ pre {
 }
 
 /* ------------------------------------------------------------------ */
+/* News (home page): date in a fixed column, text beside it          */
+/* ------------------------------------------------------------------ */
+
+
+.news {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.news-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.news-date {
+    flex: 0 0 72px;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .news-item {
+        display: block;
+    }
+
+    .news-date {
+        display: block;
+    }
+}
+
+/* ------------------------------------------------------------------ */
 /* Publications                                                        */
 /* ------------------------------------------------------------------ */
 

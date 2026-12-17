@@ -28,6 +28,9 @@ nav_order: 1
                 </p>
             </div>
 
+            <h2>News</h2>
+            {% include news.html %}
+
             <h2>Recent publications</h2>
             <ul class="publications">
                 {% for pub in site.data.publications limit:5 %}{% include publication.html pub=pub %}

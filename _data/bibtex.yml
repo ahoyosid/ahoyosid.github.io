@@ -193,6 +193,16 @@ loyola2026probing: |
     primaryClass  = {cs.CL}
   }
 
+loyola2027economic: |
+  @inproceedings{loyola2027economic,
+    author    = {Loyola, Pablo and Hoyos-Idrobo, Andrés and Ishikawa, Shion and Marrese-Taylor, Edison and Rowat, Colin},
+    title     = {Economic-Informed Persona Generation for Behaviorally Grounded {LLM} Populations},
+    booktitle = {International Conference on Learning Representations (ICLR)},
+    year      = {2027},
+    note      = {To appear},
+    url       = {https://openreview.net/forum?id=cKOn9r9ZoI}
+  }
+
 thirion2015fast: |
   @inproceedings{thirion2015fast,
     author        = {Thirion, Bertrand and Hoyos-Idrobo, Andrés and Kahn, Jonas and Varoquaux, Gael},

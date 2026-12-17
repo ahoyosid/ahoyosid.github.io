@@ -3,6 +3,17 @@
 # Fields: title, authors, venue, year, url (main link), arxiv, hal, code, nilearn,
 # figure + figure_alt (optional; schematic in img/papers/), summary, keywords.
 
+- title: "Economic-informed persona generation for behaviorally grounded LLM populations"
+  authors: "P. Loyola, A. Hoyos-Idrobo, S. Ishikawa, E. Marrese-Taylor, C. Rowat"
+  venue: "To appear in the International Conference on Learning Representations (ICLR)"
+  year: 2027
+  bibkey: loyola2027economic
+  summary: "A plausible persona prompt is not a behavioral specification: the same text can induce different choices across LLM simulators. Economically-Informed Persona Generators (EIPG) calibrate persona generators from the gap between simulated and observed choices. Informative interventions on price, quality or sustainability, rather than model capacity, decide whether calibration transfers to unseen counterfactuals; on public human choice data, calibration improves a misspecified synthetic population, though direct estimation on human data remains stronger."
+  keywords: ["large language models", "persona simulation", "discrete choice", "calibration"]
+  url: "https://openreview.net/forum?id=cKOn9r9ZoI"
+  figure: "/img/papers/eipg-persona-calibration.svg"
+  figure_alt: "A persona generator feeds an LLM simulator under interventions such as price, quality and sustainability; the gap between simulated and observed choices updates the generator, because persona text is not behavior"
+
 - title: "ColorRef: calibrating verbal feedback for color revision"
   authors: "P. Loyola, A. Hoyos-Idrobo, E. Marrese-Taylor, C. Rowat, A. Solano"
   venue: "arXiv preprint arXiv:2611.25653"

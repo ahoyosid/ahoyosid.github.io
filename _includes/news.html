@@ -1,0 +1,9 @@
+{%- assign limit = include.limit | default: 5 -%}
+<ul class="news">
+{%- for item in site.data.news limit: limit %}
+  <li class="news-item">
+    <time class="news-date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
+    <span class="news-text">{{ item.text | markdownify | strip | remove: '<p>' | remove: '</p>' }}</span>
+  </li>
+{%- endfor %}
+</ul>

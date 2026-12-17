@@ -1,0 +1,5 @@
+# News on the home page, newest first. Rendered by _includes/news.html.
+# Fields: date (YYYY-MM-DD), text (Markdown).
+
+- date: 2026-12-17
+  text: "Our paper [*Economic-Informed Persona Generation for Behaviorally Grounded LLM Populations*](https://openreview.net/pdf?id=cKOn9r9ZoI) was accepted at ICLR 2027."
